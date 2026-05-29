@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AlcivarAldazBedoyaMasapantaNavarrete.MainPage"
+             BackgroundColor="#0b1a2f">
+
+    <ScrollView>
+        <StackLayout Padding="50" Spacing="45">
+
+            <Frame BackgroundColor="#ffcc00"
+                   CornerRadius="30"
+                   Padding="50"
+                   HasShadow="True">
+                <Label Text="Catálogo Mágico: Hechiceros y Reliquias"
+                       FontSize="30"
+                       FontAttributes="Italic"
+                       HorizontalOptions="Center"
+                       TextColor="#3b2a1f"
+                       FontFamily="Italic"
+                       LineBreakMode="WordWrap"/>
+            </Frame>
+
+            <ListView x:Name="listaProductos"
+                      SeparatorColor="#ffcc00"
+                      BackgroundColor="#0b1a2f"
+                      RowHeight="100">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <TextCell Text="{Binding Name}"
+                                  Detail="{Binding Description}"
+                                  TextColor="White"
+                                  DetailColor="#ffcc00" />
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
